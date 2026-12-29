@@ -27,7 +27,7 @@ Preview never changes anything. The GUI discards its preview when the folder fie
   - both exist, neither exists, or anything does not match: refused and left untouched, with the reason reported.
 - Category folders (including ones the tool created) are never deleted.
 
-## Limits — please read
+## Limits - please read
 
 - Local filesystems only, with source and destination on the same volume, and hard-link support (e.g. NTFS, ext4, APFS). FAT/exFAT, UNC/network paths are refused on Windows; other network mounts and some cloud-synced folders are unsupported and may fail closed. Folders that Windows marks as reparse points (some cloud-sync folders) are refused.
 - Concurrent modification of the folder by other programs while the tool runs is not supported. The checks reduce risk but are not atomic.
